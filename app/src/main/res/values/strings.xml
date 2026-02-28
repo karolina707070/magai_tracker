@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">magai_tracker</string>
+    <string name="namm">Менеджер целей</string>
+    <string name="act">Активные</string>
+    <string name="vp">Выполненные</string>
+    <string name="goal">Название цели</string>
+
+    <string name="pp">0%</string>
+
+    <string name="dd">Дедлайн: 08.08.2026</string>
+    <string name="os">Осталось: 160 дней</string>
+
+    <string name="desc">Описание</string>
+    <string name="ddd">Дедлайн</string>
+    <string name="obGoal">Общая цель</string>
+</resources>
